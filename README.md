@@ -1,16 +1,142 @@
-# React + Vite
+# AVL Tree Visualizer
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+An interactive **AVL Tree visualization tool** that helps users understand how self-balancing binary search trees maintain balance during insertions, deletions, and searches.
 
-Currently, two official plugins are available:
+This project visually demonstrates AVL rotations and balance factor adjustments through real-time animations and step-by-step explanations.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+---
 
-## React Compiler
+## 🚀 Features
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+* **Interactive AVL Tree Operations**
 
-## Expanding the ESLint configuration
+  * Insert nodes
+  * Delete nodes
+  * Search nodes
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+* **Real-Time Visualization**
+
+  * Dynamic node positioning
+  * AVL tree rotations (LL, RR, LR, RL)
+
+* **Step-by-Step Algorithm Explanation**
+
+  * Each operation is broken down into sequential steps
+  * Helps users understand the logic behind balancing
+
+* **Balance Factor Indicators**
+
+  * Displays balance factor for every node
+  * Color-coded node states (balanced / unbalanced)
+
+* **Animation Speed Control**
+
+  * Adjustable visualization speed for better learning
+
+---
+
+## 🧠 What is an AVL Tree?
+
+An **AVL Tree** is a self-balancing Binary Search Tree where the difference between the heights of the left and right subtrees (called the **balance factor**) of any node is at most **±1**.
+
+If the balance factor becomes invalid, the tree automatically performs rotations to restore balance.
+
+Supported rotations:
+
+* **LL Rotation** – Right rotation
+* **RR Rotation** – Left rotation
+* **LR Rotation** – Left rotation followed by right rotation
+* **RL Rotation** – Right rotation followed by left rotation
+
+---
+
+## 🛠 Tech Stack
+
+* **React** – UI framework
+* **Vite** – Fast development build tool
+* **Tailwind CSS** – Styling
+* **Framer Motion** – Animation system
+* **JavaScript** – AVL tree logic and visualization engine
+
+---
+
+## 📂 Project Structure
+
+```
+src
+ ├ components
+ │  ├ avl
+ │  │  ├ AVLCanvas.jsx
+ │  │  ├ AVLControls.jsx
+ │  │  ├ AVLExplanation.jsx
+ │  │  ├ AVLInfo.jsx
+ │  │  ├ AVLNode.jsx
+ │  │  └ avlEngine.js
+ │  └ ui
+ │     ├ button.jsx
+ │     ├ input.jsx
+ │     ├ slider.jsx
+ │     └ tabs.jsx
+ │
+ ├ pages
+ │  └ AVLVisualizer.jsx
+ │
+ ├ App.jsx
+ ├ main.jsx
+ └ index.css
+```
+
+---
+
+## ▶️ Running the Project Locally
+
+Clone the repository:
+
+```
+git clone https://github.com/BattuNarayana/avl-visualizer.git
+cd avl-tree-visualizer
+```
+
+Install dependencies:
+
+```
+npm install
+```
+
+Run the development server:
+
+```
+npm run dev
+```
+
+Open the app in your browser:
+
+```
+http://localhost:5173
+```
+
+---
+
+## 🌐 Deployment
+
+The project can be easily deployed using platforms such as:
+
+* **Vercel**
+* **Netlify**
+* **GitHub Pages**
+
+---
+
+## 🎯 Educational Purpose
+
+This project is designed to help students and learners:
+
+* Understand **AVL Tree balancing mechanisms**
+* Visualize **tree rotations**
+* Follow **step-by-step algorithm execution**
+
+---
+
+## 📜 License
+
+This project is intended for **educational and learning purposes**.
